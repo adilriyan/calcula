@@ -1,6 +1,6 @@
 const user=(data)=>{
  const ot=document.getElementById('userin')
- console.log(ot.value+=data);
+ ot.value+=data
 
 }
 const allclear=()=>{  
